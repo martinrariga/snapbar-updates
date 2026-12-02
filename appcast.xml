@@ -3,6 +3,21 @@
     <channel>
         <title>Snapbar</title>
         <item>
+            <title>0.9</title>
+            <pubDate>Wed, 02 Dec 2026 16:40:03 +0100</pubDate>
+            <link>https://martinrariga.com</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Snapbar 0.9</h2>
+<ul>
+  <li>Put your recording on a background. Choose one in the new Background menu and the recording lands on it with rounded corners and a soft shadow. There are five gradients and thirteen paintings to pick from.</li>
+  <li>When recordings open in the editor, the background can be switched on or off there, or changed, before saving.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.9.zip" length="9696944" type="application/octet-stream" sparkle:edSignature="TtvtvogjdENhkW3exo3qOp0j0JY64xBVQayIGV4cl4lYN1lTKGR+c4vMWQr983nT/FpRrdVQHAacNxuYZQuaDQ=="/>
+        </item>
+        <item>
             <title>0.8</title>
             <pubDate>Fri, 20 Nov 2026 13:33:39 +0100</pubDate>
             <link>https://martinrariga.com</link>
@@ -32,20 +47,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.7.zip" length="2140815" type="application/octet-stream" sparkle:edSignature="XCWdAwh2AeaXTNUpR+yZ5jYnFA+RJKeEW6w7l7nr+06q1rlWdA8q5Mh9Bt00THCl/G/6/5ut1GeXLu1pYuwdAQ=="/>
-        </item>
-        <item>
-            <title>0.6</title>
-            <pubDate>Tue, 17 Nov 2026 17:44:41 +0100</pubDate>
-            <link>https://martinrariga.com</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Snapbar 0.6</h2>
-<ul>
-  <li>Turn a recording's audio on or off in the editor: a new speaker button next to the keystrokes switch. Off mutes the preview and saves the video without sound.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.6.zip" length="2114347" type="application/octet-stream" sparkle:edSignature="Xa+afQuOJCGKq2MNjyaTDrXl0QbQO7jTLupBCoOuyP8heYL7RFLftbyq5Iya/OPu3lgUhNZmKhFtNLojrMQ+DA=="/>
         </item>
     </channel>
 </rss>
