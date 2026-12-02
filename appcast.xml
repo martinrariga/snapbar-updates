@@ -3,6 +3,21 @@
     <channel>
         <title>Snapbar</title>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Wed, 02 Dec 2026 19:13:22 +0100</pubDate>
+            <link>https://martinrariga.com</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Snapbar 0.9.1</h2>
+<ul>
+  <li>New Off-White background.</li>
+  <li>The painting backgrounds are trimmed to six: Tangier, Rouen Cathedral, Seine at Giverny, Morning Haze, Houses of Parliament and Waterloo Bridge. If you had picked one of the others, the background is switched off until you choose again.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.9.1.zip" length="5051111" type="application/octet-stream" sparkle:edSignature="4jOFswC37IHw1JXp8TlJ/PBx9zZPwliXxNGSHe+4MiFIahilBvb2NpwQxoqR6JfQhPXwCRffFwYXFRs09oYWCA=="/>
+        </item>
+        <item>
             <title>0.9</title>
             <pubDate>Wed, 02 Dec 2026 16:40:03 +0100</pubDate>
             <link>https://martinrariga.com</link>
@@ -33,20 +48,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.8.zip" length="2242051" type="application/octet-stream" sparkle:edSignature="jNZD8t9r4yLk6sA8GURWKOwzqOzxoHU1OxnGWZUuiEqVkxoN2laUKV8ciBPCcmqLaptc8+bxnb+J2P0csYFiBg=="/>
-        </item>
-        <item>
-            <title>0.7</title>
-            <pubDate>Wed, 18 Nov 2026 13:25:10 +0100</pubDate>
-            <link>https://martinrariga.com</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Snapbar 0.7</h2>
-<ul>
-  <li>Snapbar now shares anonymous usage data, such as which recording type and options are used, to help decide what to improve. It never includes recordings, file names or window names. You can turn it off in About Snapbar.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/martinrariga/snapbar-updates/releases/download/updates/Snapbar-0.7.zip" length="2140815" type="application/octet-stream" sparkle:edSignature="XCWdAwh2AeaXTNUpR+yZ5jYnFA+RJKeEW6w7l7nr+06q1rlWdA8q5Mh9Bt00THCl/G/6/5ut1GeXLu1pYuwdAQ=="/>
         </item>
     </channel>
 </rss>
